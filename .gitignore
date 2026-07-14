@@ -1,0 +1,31 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific data
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode build products
+DerivedData/
+build/
+*.hmap
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Dependency build products
+Pods/
+Carthage/Build/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+Secrets.xcconfig
+*.secrets.xcconfig

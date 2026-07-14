@@ -9,9 +9,14 @@ import SwiftUI
 
 @main
 struct MeLogAppApp: App {
+        
+    init() {
+        UIView.appearance().overrideUserInterfaceStyle = .light
+    }
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            IntroView()
         }
     }
 }
